@@ -15,10 +15,10 @@ DATASETS
 
       1. VB1432:    1432 variants from 79 protein structures corresponding to 65 clusters.
                     9 mutations have double experimental data. 1 mutation is not mapping 
-                    to the strcuture. The 1LRP structure was replace with 1LMB. For structure 1WQ5
+                    to the structure. The 1LRP structure was replaced with 1LMB. For structure 1WQ5
                     was considered the chain B. Data from PMID:29597263.
-      2. S2648:     2648 variants from 132 protein strcutures corresponding to 113 clusters.
-                    Experimental DDGs of the same variants are avereged. Data from PMID:21569468.
+      2. S2648:     2648 variants from 132 protein structures corresponding to 113 clusters.
+                    Experimental DDGs of the same variants are averaged. Data from PMID:21569468.
       3. Ssym:      634 variants from 357 structures corresponding to 13 clusters.
                     Dataset composed by 342 mutations and their reverse. From the original publication,
                     the data of few mutants have been corrected.
@@ -31,7 +31,7 @@ DATASETS
       4. Myoglobin: 134 variants from myoglobin from structure 1BZ6. Experimental data are 
                     duplicated and triplicated in 14 and 3 cases respectively. The variation of                    
                     unfolding free energy (DDG) was calculated changing the sign of the DDG
-                    reported in literarture. Data from PMID:26054434
+                    reported in literature. Data from PMID:26054434
                     
       5. P53:       42 variants from P53 structure 2OCJ. Data from PMID:24281696.
 
@@ -51,7 +51,7 @@ DATASETS
 
 
      - The directory BROOM contains a 5-fold split of the BROOM dataset. Given the number of mutations
-       mutations form the same cluster the set has been diveded in 5 subsets. 
+       mutations from the same cluster the set has been divided in 5 subsets. 
        The test on this dataset can be performed as follow:
 
          Training: not SET_i train-vb1432-test-broom.tsv -> Test: SET_i broom-5fold.tsv
@@ -59,14 +59,14 @@ DATASETS
 
 
      - The directory SSYM contains a 5-fold split of the Ssym dataset. Given the large number of
-       mutations form the same cluster the set has been diveded in 5 subsets. 
+       mutations from the same cluster the set has been divided in 5 subsets. 
        The test on this dataset can be performed as follow:
 
          Training: not SET_i train-vb1432-test-ssym.tsv -> Test: SET_i ssym-5fold.tsv
          Training: not SET_i train-s2648-test-ssym.tsv  -> Test: SET_i ssym-5fold.tsv
 
 
-     - The directory MYOGLOBIN test contains the testing dataset myoglogin.tsv with the 
+     - The directory MYOGLOBIN test contains the testing dataset myoglobin.tsv with the 
        best subsets of VB1432 and S2648 to be used as possible training.
        The following prediction can be performed:
 
@@ -83,7 +83,7 @@ DATASETS
 
 
      - The directory KORPM contains 10 files for 10-folds cross-validation tests.
-       Furtermore it contains 2 training and 2 testing files. The testing files are
+       Furthermore it contains 2 training and 2 testing files. The testing files are
        Ssym and S461.
        The tests on this dataset can be performed as follow:
 
@@ -95,7 +95,7 @@ DATASETS
      - The directory PTMUL contains files for testing predictions on multiple site mutations starting from  
        a training on a set single point mutations.
        The directory also includes a 5-fold split of the PTMUL dataset. Given the number of mutations
-       mutations form the same cluster the set has been diveded in 5 subsets.
+       mutations from the same cluster the set has been divided in 5 subsets.
        The test on this dataset can be performed as follow:
 
          Training: not SET_i train-vb1432-test-ptmul.tsv -> Test: SET_i ptmul-5fold.tsv
@@ -124,8 +124,8 @@ TESTING
            The full list of mutations are reported in the file data/unique-mutations-input.txt
            and example of input file with two input features is data/ifeatures-KYTJ820101-BASU050101.txt.
      
-     Finally run scripts/test.py input_feature_file.txt to score the performace of your method.
+     Finally run scripts/test.py input_feature_file.txt to score the performance of your method.
      For example runs:
            ./scripts/test.py ./data/ifeatures-KYTJ820101-BASU050101.txt
 
-
+Last update: 2026-12-01
